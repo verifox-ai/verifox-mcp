@@ -1,6 +1,7 @@
 # Verifox MCP Server
 
 [![smithery badge](https://smithery.ai/badge/verifox-ai/email-verifier)](https://smithery.ai/servers/verifox-ai/email-verifier)
+[![verifox-mcp MCP server](https://glama.ai/mcp/servers/verifox-ai/verifox-mcp/badges/score.svg)](https://glama.ai/mcp/servers/verifox-ai/verifox-mcp)
 
 MCP (Model Context Protocol) server that gives Claude and other AI assistants the **Verifox** API — **verify email deliverability** and **find business emails**, both single and in bulk.
 
@@ -27,6 +28,10 @@ Add to your Claude Desktop config (`~/Library/Application Support/Claude/claude_
 Get a free API key (1,000 credits) at **https://verifox.ai/dashboard/api**. Restart Claude Desktop and ask it to "verify these emails".
 
 Config paths and add-commands for Claude Code, Claude Desktop, ChatGPT, Cursor, Gemini CLI, Kiro and Codex: **https://verifox.ai/email-verification-mcp**
+
+## Try it on Glama
+
+The [Verifox listing on Glama](https://glama.ai/mcp/servers/verifox-ai/verifox-mcp) shows every tool and the server's quality score, and you can test it online in the [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
 
 ## Tools
 
