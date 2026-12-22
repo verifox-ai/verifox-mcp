@@ -182,6 +182,8 @@ function buildServer(): McpServer {
   server.registerTool(
     "verify_email",
     {
+      title: "Verify one email",
+      annotations: { readOnlyHint: false, destructiveHint: false },
       description:
         "Verify whether ONE email address is deliverable. Checks syntax, MX, SMTP, catch-all, disposable, free-provider and role detection, and returns a 0-100 quality score. Charges 1 Fox Credit per check, including a repeat answered from the 24-hour result cache.",
       inputSchema: {
@@ -202,6 +204,8 @@ function buildServer(): McpServer {
   server.registerTool(
     "verify_emails",
     {
+      title: "Verify a list of emails",
+      annotations: { readOnlyHint: false, destructiveHint: false },
       description:
         "Bulk-verify a LIST of email addresses. Submits the whole list, waits for completion, and returns one result per email (same fields as verify_email). Best for cleaning lead lists. Charges 1 Fox Credit per email. Large lists that don't finish quickly return a jobId to poll with get_job.",
       inputSchema: {
@@ -238,6 +242,8 @@ function buildServer(): McpServer {
   server.registerTool(
     "find_email",
     {
+      title: "Find one business email",
+      annotations: { readOnlyHint: false, destructiveHint: false },
       description:
         "Find ONE person's business email from their name and company domain. Generates ~50 permutations and SMTP-verifies each, waits for the result, and returns the best match (or not_found). Charges 10 Fox Credits per find.",
       inputSchema: {
@@ -281,6 +287,8 @@ function buildServer(): McpServer {
   server.registerTool(
     "find_emails",
     {
+      title: "Find business emails for a list",
+      annotations: { readOnlyHint: false, destructiveHint: false },
       description:
         "Bulk-find business emails for a LIST of contacts (name + company domain each). Submits the list, waits for completion, and returns the found email per contact. Up to 1000 contacts. Charges 10 Fox Credits per contact. Large lists that don't finish quickly return a jobId to poll with get_job.",
       inputSchema: {
@@ -344,6 +352,8 @@ function buildServer(): McpServer {
   server.registerTool(
     "get_credits",
     {
+      title: "Get credit balance",
+      annotations: { readOnlyHint: true },
       description:
         "Get the current Fox Credit balance for the Verifox account tied to the API key. Free — no credits charged. Use it to check remaining balance before a big verify/find run (verify = 1 credit/email, find = 10 credits/contact).",
       inputSchema: {},
@@ -354,6 +364,8 @@ function buildServer(): McpServer {
   server.registerTool(
     "get_job",
     {
+      title: "Get job status",
+      annotations: { readOnlyHint: true },
       description:
         "Check an async job started by verify_emails, find_email, or find_emails. Returns results if finished, otherwise the current status. Use the type shown in the submitting tool's response.",
       inputSchema: {
